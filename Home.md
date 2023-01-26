@@ -9,7 +9,7 @@
 - [0722 스크럼](https://github.com/songgaram/elice-wiki-upgrade/wiki/0713-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ## 배포 과정
-> 기간 : 220728 ~ 220829
+> 기간 : 22.07.28 ~ 22.08.29
 ### 배포 회고
 
 |Blog Post|
