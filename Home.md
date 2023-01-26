@@ -9,8 +9,12 @@
 - [0722 스크럼](https://github.com/songgaram/elice-wiki-upgrade/wiki/0713-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ## 배포 과정
-- 기간 : 220728 ~ 220829
-- 배포 회고
-  - [배포연대기 상](https://velog.io/@songgaram/배포-연대기-상)
-  - [배포연대기 중](https://velog.io/@songgaram/배포-연대기-중)
-  - [배포연대기 하(포스팅 중)]
+> 기간 : 220728 ~ 220829
+### 배포 회고
+
+|Blog Post|
+|:---:|
+|[배포연대기 상](https://velog.io/@songgaram/배포-연대기-상)|
+|[배포연대기 중](https://velog.io/@songgaram/배포-연대기-중)|
+|배포연대기 하(포스팅 중)|
+
